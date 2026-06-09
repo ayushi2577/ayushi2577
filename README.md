@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on Full-Stack Django applications, REST APIs, and AI-integrated web platforms<br>👯 I’m looking to collaborate on Open Source projects, Backend Development, Django-based applications, and AI tools<br>🤝 I’m looking for help with scalable backend architecture, advanced system design, and production-level deployments<br>🌱 I’m currently learning Advanced Django, Django REST Framework, AI integration, SaaS development, and scalable backend systems.
+🔭 I’m currently working on Full-Stack Django applications, REST APIs, and AI-integrated web platforms<br>👯 I’m looking to collaborate on Open Source projects, Backend Development, Django-based applications, and AI tools<br>🤝 I’m looking for help with scalable backend architecture, advanced system design, and production-level deployments<br>🌱 I am currently learning Advanced Django, Django REST Framework, AI integration, SaaS development, and scalable backend systems.
 
 
 ## 🌐 Socials:
