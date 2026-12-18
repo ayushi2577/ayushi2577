@@ -1,7 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Ayushi%20Agrawal&fontSize=52&fontColor=fff&animation=twinkling&fontAlignY=38&desc=Backend%20%26%20AI%20Engineer&descSize=20&descAlignY=58" width="100%" />
-
+<img src="https://user-images.githubusercontent.com/74038190/221352989-518609ab-b4d1-459e-929f-a08cd2bd9b3c.gif" width="900">
 # 👩‍💻 Ayushi Agrawal
 
 **Backend & AI Engineer** | Python · Django · REST APIs · LLM Integration · Open Source
