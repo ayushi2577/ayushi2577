@@ -157,16 +157,6 @@ A security pipeline for Django that detects bots and attacks, validates payloads
 | 🎓 **EduMetrics** | AI-powered academic advisory platform. Dual-database architecture with a custom Django ORM router (read-only access to a college DB), ML-driven weekly risk scoring across 8 JWT-secured endpoints to flag at-risk students, plus a multi-stage semester analysis pipeline. | ![DRF](https://img.shields.io/badge/-DRF-A30000?style=flat-square&logo=django&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![scikit-learn](https://img.shields.io/badge/-scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) | [Visit](https://edu-metrics-five.vercel.app) | [Repo](https://github.com/ayushi2577) |
 | 🏨 **BestBliss** | Full-stack luxury hotel platform with a live REST API for room bookings, food ordering, dynamic loyalty programs, and a personalised guest dashboard. | ![Django](https://img.shields.io/badge/-Django-092E20?style=flat-square&logo=django&logoColor=white) ![Tailwind](https://img.shields.io/badge/-Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![SQLite](https://img.shields.io/badge/-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) | — | [Repo](https://github.com/ayushi2577/BestBliss) |
 
-<div align="center">
-
-<a href="https://github.com/ayushi2577/BestBliss">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=ayushi2577&repo=BestBliss&theme=tokyonight&hide_border=true" width="48%" />
-</a>
-
-</div>
-
-> 💡 Pin your top repos on your profile and add more cards above using the same `repo=` pattern.
-
 ---
 
 <div align="center">
@@ -264,13 +254,6 @@ graph TB
     style C fill:#4ECDC4,color:#fff
     style D fill:#FFD93D,color:#000
 ```
-
----
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=6,20,25&height=70&section=header&text=Roadmap&fontSize=28&fontColor=fff&fontAlignY=65&animation=fadeIn" width="100%" />
-</div>
-
 ---
 
 <div align="center">
@@ -302,9 +285,6 @@ graph TB
 [![GitHub](https://img.shields.io/badge/Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ayushi2577)
 
 <br>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,24,25&height=150&section=footer&text=Thanks%20for%20Visiting!&fontSize=35&fontColor=fff&fontAlignY=75" />
-
 
 <img src="https://komarev.com/ghpvc/?username=ayushi2577&label=Profile%20Views&color=9333EA&style=flat-square" />
 
