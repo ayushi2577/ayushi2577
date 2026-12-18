@@ -41,30 +41,6 @@
 <img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=6,11,20&height=70&section=header&text=GitHub%20Stats&fontSize=28&fontColor=fff&fontAlignY=65&animation=fadeIn" width="100%" />
 </div>
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-stats-extended.vercel.app/api?username=ayushi2577&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
-<img src="https://streak-stats.demolab.com/?user=ayushi2577&theme=tokyonight&hide_border=true" width="48%" />
-
-<br>
-
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ayushi2577&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ayushi2577&theme=tokyo-night&hide_border=true" width="48%" />
-
-<br>
-
-<img src="https://github-profile-trophy.vercel.app/?username=ayushi2577&theme=tokyonight&no-frame=true&row=1&column=7" width="95%" />
-
-</div>
-
----
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=11,20,24&height=70&section=header&text=About%20Me&fontSize=28&fontColor=fff&fontAlignY=65&animation=fadeIn" width="100%" />
-</div>
-
 ## 👋 About Me
 
 ```python
@@ -295,23 +271,29 @@ graph TB
 <img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=6,20,25&height=70&section=header&text=Roadmap&fontSize=28&fontColor=fff&fontAlignY=65&animation=fadeIn" width="100%" />
 </div>
 
-## 🗺️ Roadmap
+## 📊 GitHub Stats
 
-```mermaid
-graph LR
-    A[🎯 Next] --> B[More PyPI releases]
-    A --> C[Deeper RAG & agent systems]
-    A --> D[Robotics + ML research]
-    A --> E[Cloud & DevOps - Azure]
-```
+<div align="center">
+
+<img src="https://github-stats-extended.vercel.app/api?username=ayushi2577&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
+<img src="https://streak-stats.demolab.com/?user=ayushi2577&theme=tokyonight&hide_border=true" width="48%" />
+
+<br>
+
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ayushi2577&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ayushi2577&theme=tokyo-night&hide_border=true" width="48%" />
+
+<br>
+
+<img src="https://github-profile-trophy.vercel.app/?username=ayushi2577&theme=tokyonight&no-frame=true&row=1&column=7" width="95%" />
+
+</div>
 
 ---
 
 <div align="center">
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&border=true" alt="Dev Quote" width="70%" />
-
-<br>
+<img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=11,20,24&height=70&section=header&text=About%20Me&fontSize=28&fontColor=fff&fontAlignY=65&animation=fadeIn" width="100%" />
+</div>
 
 ### 🤝 Let's Build Something Together
 
