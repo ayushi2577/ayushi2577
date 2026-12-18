@@ -35,7 +35,11 @@
 
 </div>
 
----
+----
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=11,20,24&height=70&section=header&text=About%20Me&fontSize=28&fontColor=fff&fontAlignY=65&animation=fadeIn" width="100%" />
+</div>
 
 ## 👋 About Me
 
@@ -290,11 +294,6 @@ graph TB
 
 </div>
 
----
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=11,20,24&height=70&section=header&text=About%20Me&fontSize=28&fontColor=fff&fontAlignY=65&animation=fadeIn" width="100%" />
-</div>
 
 ### 🤝 Let's Build Something Together
 
@@ -306,7 +305,6 @@ graph TB
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,24,25&height=150&section=footer&text=Thanks%20for%20Visiting!&fontSize=35&fontColor=fff&fontAlignY=75" />
 
-**⭐️ From [ayushi2577](https://github.com/ayushi2577) — Made with 💜 in Markdown**
 
 <img src="https://komarev.com/ghpvc/?username=ayushi2577&label=Profile%20Views&color=9333EA&style=flat-square" />
 
