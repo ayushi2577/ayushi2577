@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://user-images.githubusercontent.com/74038190/221352989-518609ab-b4d1-459e-929f-a08cd2bd9b3c.gif" width="900">
+<img src="https://user-images.githubusercontent.com/74038190/221352975-94759904-aa4c-4032-a8ab-b546efb9c478.gif" width="900">
 # 👩‍💻 Ayushi Agrawal
 
 **Backend & AI Engineer** | Python · Django · REST APIs · LLM Integration · Open Source
