@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://user-images.githubusercontent.com/74038190/213910845-af37a709-8995-40d6-be59-724526e3c3d7.gif" width="900">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Ayushi%20Agrawal&fontSize=52&fontColor=fff&animation=twinkling&fontAlignY=38&desc=Backend%20%26%20AI%20Engineer&descSize=20&descAlignY=58" width="100%" />
 
 # 👩‍💻 Ayushi Agrawal
 
